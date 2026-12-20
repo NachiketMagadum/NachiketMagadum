@@ -33,7 +33,7 @@
 ### 🚀 Selected projects
 
 - **Telecom Customer Churn Prediction** (MSc, 2025) — XGBoost + TabNet w/ Optuna Bayesian tuning, 5-seed bagging, out-of-fold-frozen thresholds. Built end-to-end pipeline incl. EDA, FE, evaluation.
-- **IoT Accident Detection & Emergency Response System** (Award-winning Final-Year Project, 2024) — Real-time crash detection on Arduino + ADXL355 + GSM + GPS. Isolation Forest anomaly model in Python to filter false positives. Streamed live data to ThingSpeak.
+- **IoT Accident Detection & Emergency Response System** (Best Final-Year Project, 2024; team of four) — Real-time crash detection on Arduino + ADXL345 + GSM + GPS, with SMS alerts carrying the GPS location. Accelerometer data from an ESP32 test bot was streamed to ThingSpeak and analysed offline with Isolation Forest to set the crash thresholds.
 - **Real-Time Chat Application** (2023) — MERN + Socket.io + JWT, low-latency messaging w/ concurrent users.
 
 ### 📚 Currently learning
